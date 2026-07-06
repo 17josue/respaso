@@ -21,3 +21,4 @@ int main(int argc, char** argv) {
 }
 //final
 // el josue el mas homosexual
+// nada es igual me cuesrta aceptar
